@@ -1,0 +1,11 @@
+x := 10;
+y := 20;
+z := x + y * 2;
+if x > 5 then begin
+  print x;
+  read y
+end;
+while z < 100 begin
+  z := z + 1
+end;
+result := (x + y) / 2
